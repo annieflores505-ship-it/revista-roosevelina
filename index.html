@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roosvelinos – Revista 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Syne:wght@700..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1ECE2;--bg2:#E6DFD0;--ink:#1B1A17;--mut:#55514A;--acc:#C2410C;--grn:#2F7D4F;--rail:#1B1A17;--line:#D4CBB8;--paper:#FBF8F1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151412;--bg2:#1E1C19;--ink:#EDE7DB;--mut:#B5AE9F;--acc:#F2784B;--grn:#6FCB8F;--rail:#0D0C0B;--line:#2C2925}}
+:root[data-theme="dark"]{--bg:#151412;--bg2:#1E1C19;--ink:#EDE7DB;--mut:#B5AE9F;--acc:#F2784B;--grn:#6FCB8F;--rail:#0D0C0B;--line:#2C2925}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(24px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.15rem/1.65 "Hanken Grotesk",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--rail);z-index:30}
+h1,h2,h3{font-family:Syne,"Hanken Grotesk",sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(2.2rem,4.6vw,4rem);max-width:16ch}h3{font-size:1.5rem}p{margin:0}img,video{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.rail{position:fixed;left:0;top:env(safe-area-inset-top,0px);bottom:0;width:320px;background:var(--rail);color:#EFE9DD;padding:36px 32px;display:flex;flex-direction:column;gap:22px;z-index:20;overflow:auto}
+.rail img{height:72px;width:auto;align-self:flex-start}.rail h1{font-size:2.2rem}.rail small{display:block;color:#B8B0A0;font-size:1rem;margin-top:10px}
+.rail nav{display:flex;flex-direction:column;gap:2px;margin-top:8px}.rail nav a{text-decoration:none;padding:9px 0;border-bottom:1px solid #34302A;font-weight:600;color:#CFC8B8}.rail nav a:hover,.rail nav a.on{color:#F2784B}
+.rail .foot{margin-top:auto;color:#B8B0A0;font-size:.95rem}
+main{margin-left:320px}
+section{padding:104px clamp(24px,5vw,72px)}.in{max-width:1040px;margin:auto}
+.lead{margin-top:20px;max-width:54ch;color:var(--mut)}
+.fr{border:10px solid var(--paper);box-shadow:0 16px 36px rgba(0,0,0,.22);object-fit:cover}
+.c1{position:relative;height:clamp(440px,60vw,660px);margin-top:52px}.c1 img{position:absolute}
+.c1 .a{left:0;top:6%;width:52%;height:74%;transform:rotate(-2deg)}.c1 .b{left:46%;top:0;width:28%;height:86%;transform:rotate(2deg);object-position:center 20%}.c1 .c{right:0;bottom:0;width:42%;height:52%;transform:rotate(-1deg)}
+.hero h2{font-size:clamp(2.8rem,6.6vw,6rem);max-width:13ch}
+.hist{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.big{font:800 clamp(5.5rem,13vw,10rem)/.85 Syne,sans-serif;color:var(--acc);letter-spacing:-.05em;margin-bottom:18px}
+.hist .ph{position:relative;height:560px}.hist .ph img{position:absolute}.hist .p1{left:0;top:0;width:78%;height:300px}.hist .p2{right:0;bottom:0;width:70%;height:300px}
+.alt{background:var(--bg2)}
+.scr{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 24px;margin-top:40px}
+.cd{flex:0 0 min(78vw,340px);scroll-snap-align:start}.cd img{width:100%;height:400px;object-fit:cover;border-radius:6px}.cd p{margin-top:12px;font-weight:600}
+.ar{display:flex;gap:10px;margin-top:6px}.ar button{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font-size:1.3rem;cursor:pointer}
+.rows{margin-top:40px;border-top:2px solid var(--ink)}.row{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline}.row h3{font-size:clamp(1.6rem,3vw,2.4rem)}.row p{color:var(--mut)}
+.band{margin-top:48px;width:100%;height:320px;object-fit:cover;border-radius:6px}
+.mos{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,190px);gap:10px;margin-top:44px}.mos img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.eco{position:relative;margin-top:44px}.eco .big2{width:100%;height:520px;object-fit:cover;border-radius:6px}
+.eco .tx{position:absolute;left:-18px;bottom:-34px;width:min(520px,86%);background:var(--grn);color:#fff;padding:30px 34px;border-radius:6px}.eco .tx h3{font-size:1.9rem}.eco .tx p{margin-top:10px;font-size:1.05rem}
+.eco .sm{position:absolute;right:-8px;top:-30px;width:230px;height:170px}
+.blk{background:#C2410C;color:#FFF8F0}.blk h2{max-width:14ch;font-size:clamp(2.6rem,6vw,5rem)}.blk p{margin-top:20px;font-size:1.3rem;max-width:40ch}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}.gal img:nth-child(1),.gal img:nth-child(6){grid-column:span 2;aspect-ratio:16/9}
+.end{text-align:center;padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}.end img{height:110px;width:auto;margin:0 auto 26px}.end h2{margin:auto;max-width:18ch}.end p{margin-top:18px;color:var(--mut)}
+@media (max-width:900px){.rail{position:sticky;top:env(safe-area-inset-top,0px);width:auto;flex-direction:row;align-items:center;gap:14px;padding:10px 18px;overflow:visible}.rail img{height:44px}.rail h1{font-size:1.15rem}.rail small,.rail .foot{display:none}.rail nav{flex-direction:row;overflow-x:auto;margin:0 0 0 auto;max-width:55%}.rail nav a{border:0;white-space:nowrap;padding:6px 10px}main{margin-left:0}section{padding:72px 22px}.hist{grid-template-columns:1fr}.hist .ph{height:480px}.row{grid-template-columns:1fr;gap:8px}.mos{grid-template-rows:repeat(4,120px)}.eco .big2{height:380px}.eco .tx{left:0;bottom:-40px}.eco .sm{display:none}.band{height:200px}.gal{grid-template-columns:repeat(2,1fr)}.gal img:nth-child(1),.gal img:nth-child(6){grid-column:span 2}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<aside class="rail"><img src="media/escudo.png" alt="Escudo de la I.E. Franklin Roosevelt"><div><h1>Franklin Roosevelt</h1><small>Revista de un año escolar · 2026</small></div>
+<nav id="nv"><a href="#inicio">Empezar</a><a href="#historia">Nuestra historia</a><a href="#aula">En el aula</a><a href="#talento">Talento</a><a href="#patio">En el patio</a><a href="#entorno">El entorno</a><a href="#colegio">Nuevo colegio</a><a href="#galeria">Galería</a></nav><p class="foot">Tiabaya, Arequipa</p></aside>
+<main>
+<section id="inicio" class="hero"><div class="in"><h2>Aquí aprendemos, aquí nos reconocemos.</h2><p class="lead">Un recorrido por el año escolar 2026 de la I.E. Franklin Roosevelt: sus aulas, sus patios, sus logros y su gente.</p>
+<div class="c1"><img class="fr a" src="media/grupo.jpg" alt="Grupo de estudiantes en el patio verde"><img class="fr b" src="media/acto.jpg" alt="Autoridad con micrófono en un acto escolar"><img class="fr c" src="media/cartel.jpg" alt="Estudiantes con el cartel del colegio"></div></div></section>
+<section id="historia" class="alt"><div class="in hist"><div><div class="big">120+</div><h2>Un colegio que lleva más de un siglo en Tiabaya</h2><p class="lead">Educación primaria y secundaria con valores cívicos, identidad cultural y excelencia académica. Directivos, docentes, estudiantes y familias hacen de esta una sola comunidad.</p></div><div class="ph"><img class="fr p1" src="media/directivos.jpg" alt="Directivos y docentes de la institución"><img class="fr p2" src="media/trajes-tipicos.jpg" alt="Estudiantes con trajes típicos en las gradas"></div></div></section>
+<section id="aula"><div class="in"><h2>Dentro del aula también se vive</h2><p class="lead">Desde el primer día de clases se crean espacios seguros y participativos para preguntar, proponer y liderar.</p>
+<div class="scr" id="sc"><div class="cd"><img src="media/docente.jpg" alt="Docente explicando frente a una pantalla" loading="lazy"><p>Explicar, preguntar, descubrir</p></div><div class="cd"><img src="media/aula.jpg" alt="Aula con estudiantes" loading="lazy"><p>Aulas llenas de ideas</p></div><div class="cd"><img src="media/marco.jpg" alt="Estudiantes con un marco decorado" loading="lazy"><p>Aprender también es jugar</p></div><div class="cd"><img src="media/paneles.jpg" alt="Estudiantes con uniforme junto a paneles" loading="lazy"><p>Orden y compañerismo</p></div><div class="cd"><img src="media/premiadas.jpg" alt="Estudiantes premiadas con diplomas" loading="lazy"><p>El esfuerzo se reconoce</p></div></div>
+<div class="ar"><button id="pv" aria-label="Anterior">←</button><button id="nx" aria-label="Siguiente">→</button></div></div></section>
+<section id="talento" class="alt"><div class="in"><h2>Talento que se nota</h2>
+<div class="rows"><div class="row"><h3>Innovación educativa</h3><p>Proyectos reconocidos, con una trayectoria ganadora en FONDEP.</p></div><div class="row"><h3>Ciencia, robótica y lectura</h3><p>Presencia destacada en concursos de ciencia, tecnología, robótica y comprensión lectora.</p></div><div class="row"><h3>Mérito en el distrito</h3><p>Estudiantes premiados por su esfuerzo y su constancia.</p></div></div>
+<img class="band" src="media/fila-carteles.jpg" alt="Estudiantes formados con carteles en el patio" loading="lazy"></div></section>
+<section id="patio"><div class="in"><h2>Cultura, juego y deporte</h2><p class="lead">Danza, competencia y trabajo en equipo: así se siente la identidad roosvelina.</p>
+<div class="mos"><img style="grid-area:1/1/4/4" src="media/deporte.jpg" alt="Equipo de estudiantes en la loza deportiva" loading="lazy"><img style="grid-area:4/1/5/4" src="media/trajes-tipicos.jpg" alt="Estudiantes con trajes típicos" loading="lazy"><img style="grid-area:1/4/3/7" src="media/mascota.jpg" alt="Estudiantes y mascota en el patio" loading="lazy"><img style="grid-area:3/4/5/6" src="media/arco.jpg" alt="Estudiantes bajo un arco decorado" loading="lazy"><img style="grid-area:3/6/5/7" src="media/juego.jpg" alt="Juego educativo en el piso del patio" loading="lazy"></div></div></section>
+<section id="entorno" class="alt"><div class="in"><h2>Cuidamos lo que nos rodea</h2><div class="eco"><img class="big2" src="media/patio-cerros.jpg" alt="Estudiantes sentados en el patio con cerros de fondo" loading="lazy"><img class="fr sm" src="media/carteles.jpg" alt="Estudiantes con carteles de prevención" loading="lazy"><div class="tx"><h3>Eco Escuela y prevención</h3><p>Jornadas de prevención y trabajo junto a instituciones de Tiabaya para formar ciudadanos responsables.</p></div></div></div></section>
+<section id="colegio" class="blk"><div class="in"><h2>El nuevo colegio ya es nuestro</h2><p>Un espacio nuevo, pensado para que la familia Franklin Roosevelt siga creciendo.</p></div></section>
+<section id="galeria"><div class="in"><h2>Más momentos del año</h2><p class="lead">Algunas imágenes más de lo que vivimos en 2026.</p><div class="gal"><img src="media/cartel.jpg" alt="Estudiantes con el cartel del colegio" loading="lazy"><img src="media/grupo.jpg" alt="Grupo de estudiantes en el patio verde" loading="lazy"><img src="media/paneles.jpg" alt="Estudiantes con uniforme junto a paneles" loading="lazy"><img src="media/marco.jpg" alt="Estudiantes con un marco decorado" loading="lazy"><img src="media/directivos.jpg" alt="Directivos y docentes de la institución" loading="lazy"><img src="media/aula.jpg" alt="Aula con estudiantes" loading="lazy"></div></div></section>
+<section class="end alt"><div class="in"><img src="media/escudo.png" alt="Escudo de la I.E. Franklin Roosevelt"><h2>Gracias por ser parte de esta familia</h2><p>I.E. Franklin Roosevelt, Tiabaya, Arequipa. “Un Roosvelino, un proyecto de vida”.</p></div></section>
+</main>
+<script>
+(function(){var s=document.getElementById("sc");function g(d){s.scrollBy({left:d*360,behavior:"smooth"})}
+document.getElementById("pv").onclick=function(){g(-1)};document.getElementById("nx").onclick=function(){g(1)};
+var L=[].slice.call(document.querySelectorAll("#nv a"));
+if("IntersectionObserver" in window){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){L.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id)})}})},{rootMargin:"-40% 0px -55% 0px"});
+L.forEach(function(a){var t=document.querySelector(a.getAttribute("href"));if(t)o.observe(t)})}})();
+</script></body></html>
